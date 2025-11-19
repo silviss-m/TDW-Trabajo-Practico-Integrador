@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="es-AR" data-bs-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Portafolio</title>
+  </head>
+  <body>
+    <header>
+      <!-- Menú de navegación -->
+      <nav class="bg-navbar navbar navbar-expand-lg py-3">
+        <div class="container">
+          <a class="navbar-brand" href="#"
+            ><span class="fw-bold text-white">SILVINA</span></a
+          >
+          <!-- Menú hamburguesa -->
+          <button
+            class="bg-primario border-0 navbar-toggler p-2"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span
+              class="align-items-center d-flex fw-semibold menu-btn text-white"
+            >
+              MENU
+              <span class="navbar-toggler-icon"></span>
+            </span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="ms-auto navbar-nav">
+              <!-- Elementos de la barra de navegación -->
+              <li class="nav-item">
+                <a
+                  class="nav-link text-light"
+                  aria-current="page"
+                  href="#portfolio"
+                  ><span class="fw-bold">PORTFOLIO</span></a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-light" href="#sobre-mi"
+                  ><span class="fw-bold">SOBRE MÍ</span></a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-light" href="#contacto"
+                  ><span class="fw-bold">CONTACTO</span></a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Presentación -->
+      <section
+        class="align-items-center bg-primario container-fluid d-flex flex-column gap-3 justify-content-center py-5"
+      >
+        <img
+          src="./img/avatarsil.png"
+          alt="Avatar"
+          class="mb-3 img-fluid"
+          width="180px"
+        />
+
+        <!-- Mi nombre -->
+        <h1 class="display-5 fw-bolder m-0 text-white">SILVINA MUCH</h1>
+
+        <!-- Artesanía de estrella -->
+        <div class="align-items-center d-flex gap-2">
+          <div class="line"></div>
+          <i class="fa-solid fa-star fs-5 text-white"></i>
+          <div class="line"></div>
+        </div>
+
+        <!-- Descripción -->
+        <p class="fw-medium text-center text-white">
+          Maquetadora web - Entusiasta - Autodidacta
+        </p>
+      </section>
+
+      <!-- Portfolio -->
+      <section
+        class="align-items-center bg-white d-flex flex-column gap-3 my-5 py-3"
+      >
+        <!-- Título Portfolio -->
+        <h2 id="portfolio" class="display-6 fw-bolder text-color-secondary">
+          PORTFOLIO
+        </h2>
+
+        <!-- Artesanía de estrella -->
+        <div class="align-items-center d-flex gap-2">
+          <div class="bg-color-secondary line"></div>
+          <i class="fa-solid fa-star fs-5 text-color-secondary"></i>
+          <div class="bg-color-secondary line"></div>
+        </div>
+
+        <!-- Cartas -->
+        <section class="container">
+          <!-- Fila -->
+          <div class="mb-5 row">
+            <!-- Tarjeta 1 Lemon Pie -->
+            <article
+              class="col-12 col-lg-4 col-md-6"
+              data-bs-toggle="modal"
+              data-bs-target="#Modal-LemonPie"
+            >
+              <div class="bg-white border-0 card">
+                <img
+                  src="./img/lemon-pie.jpeg"
+                  class="card-img-top"
+                  alt="Imagen Lemon Pie"
+                />
+                <h3 class="fw-bold text-black text-center">Lemon Pie</h3>
+                <div class="hover-tarjeta">
+                  <i class="fa-solid fa-plus"></i>
+                </div>
+              </div>
+            </article>
+
+            <!-- Tarjeta 2 CV Batman -->
+            <article
+              class="col-12 col-lg-4 col-md-6"
+              data-bs-toggle="modal"
+              data-bs-target="#Modal-CVBatman"
+            >
+              <div class="bg-white border-0 card">
+                <img
+                  src="./img/CVBatman.png"
+                  class="card-img-top"
+                  alt="Imagen CV Batman"
+                />
+                <h3 class="fw-bold text-black text-center">CV Batman</h3>
+                <div class="hover-tarjeta">
+                  <i class="fa-solid fa-plus"></i>
+                </div>
+              </div>
+            </article>
+
+            <!-- Tarjeta 3 Súperhéroes-->
+            <article
+              class="col-12 col-lg-4 col-md-6"
+              data-bs-toggle="modal"
+              data-bs-target="#Modal-Supers"
+            >
+              <div class="bg-white border-0 card">
+                <img
+                  src="./img/super.png"
+                  class="card-img-top"
+                  alt="Imagen Superhéroes"
+                />
+                <h3 class="fw-bold text-black text-center">Súpers</h3>
+                <div class="hover-tarjeta">
+                  <i class="fa-solid fa-plus"></i>
+                </div>
+              </div>
+            </article>
+
+            <!-- Tarjeta 4 Pet Shop -->
+            <article
+              class="col-12 col-lg-4 col-md-6"
+              data-bs-toggle="modal"
+              data-bs-target="#Modal-PetShop"
+            >
+              <div class="bg-white border-0 card">
+                <img
+                  src="./img/petshop.jpeg"
+                  class="card-img-top"
+                  alt="Imagen Pet Shop"
+                />
+                <h3 class="fw-bold text-black text-center">Pet Shop</h3>
+                <div class="hover-tarjeta">
+                  <i class="fa-solid fa-plus"></i>
+                </div>
+              </div>
+            </article>
+
+            <!-- Tarjeta 5 Pizzería -->
+            <article
+              class="col-12 col-lg-4 col-md-6"
+              data-bs-toggle="modal"
+              data-bs-target="#Modal-Pizzeria"
+            >
+              <div class="bg-white border-0 card">
+                <img
+                  src="./img/pizza.jpeg"
+                  class="card-img-top"
+                  alt="Imagen Pizzería"
+                />
+                <h3 class="fw-bold text-black text-center">Pizzería</h3>
+                <div class="hover-tarjeta">
+                  <i class="fa-solid fa-plus"></i>
+                </div>
+              </div>
+            </article>
+
+            <!-- Tarjeta 6 Game Shop -->
+            <article
+              class="col-12 col-lg-4 col-md-6"
+              data-bs-toggle="modal"
+              data-bs-target="#Modal-GameShop"
+            >
+              <div class="bg-white border-0 card">
+                <img
+                  src="./img/gameshop.jpeg"
+                  class="card-img-top"
+                  alt="Imagen Game Shop"
+                />
+                <h3 class="fw-bold text-black text-center">Game Shop</h3>
+                <div class="hover-tarjeta">
+                  <i class="fa-solid fa-plus"></i>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Modales -->
+          <!-- Modal Tarjeta 1 -->
+          <article>
+            <div
+              class="modal fade"
+              id="Modal-LemonPie"
+              tabindex="-1"
+              aria-labelledby="modal-title-lemonpie"
+              aria-hidden="true"
+            >
+              <div class="modal-dialog modal-lg">
+                <div class="bg-white border borde-primario modal-content">
+                  <div
+                    class="align-items-center border-bottom-0 d-flex flex-column gap-2 modal-header pb-0"
+                  >
+                    <button
+                      type="button"
+                      class="btn-close"
+                      data-bs-dismiss="modal"
+                      data-bs-theme="light"
+                      aria-label="Close"
+                    ></button>
+
+                    <h1
+                      class="fs-3 fw-bolder modal-title text-color-secondary"
+                      id="modal-title-lemonpie"
+                    >
+                      LEMON PIE
+                    </h1>
+
+                    <!-- Artesanía de estrella -->
+                    <div class="align-items-center d-flex gap-3">
+                      <div class="bg-color-secondary line"></div>
+                      <i class="fa-solid fa-star fs-5 text-color-secondary"></i>
+                      <div class="bg-color-secondary line"></div>
+                    </div>
+                  </div>
+
+                  <div class="align-items-center d-flex flex-column modal-body">
+                    <img
+                      src="./img/lemon-pie.jpeg"
+                      alt="Imagen de Lemon Pie"
+                      class="img-fluid"
+                    />
+                    <!-- Descripción de la página -->
+                    <p
+                      class="ff-su fw-medium mb-0 text-black text-center w-75"
+                      style="font-size: 14px"
+                    >
+                      Uno de los primeros trabajos realizados para la materia
+                      Taller de Diseño Web. Es una página web sencilla que lista
+                      los ingredientes y el paso a paso necesarios para hacer un
+                      Lemon Pie.
+                    </p>
+                  </div>
+                  <div
+                    class="border-0 d-flex ff-su justify-content-center modal-footer pb-4 pt-0"
+                  >
+                    <a
+                      class="bg-primario btn fw-medium text-white"
+                      href="https://silviss-m.github.io/Clase-3/"
+                      style="font-size: 13.5px"
+                      ><i class="fas fa-xmark" style="font-size: 13px"></i>
+                      Visitar Sitio</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Modal Tarjeta 2 -->
+          <article>
+            <div
+              class="modal fade"
+              id="Modal-CVBatman"
+              tabindex="-1"
+              aria-labelledby="modal-title-cv-batman"
+              aria-hidden="true"
+            >
+              <div class="modal-dialog modal-lg">
+                <div class="bg-white border borde-primario modal-content">
+                  <div
+                    class="align-items-center border-bottom-0 d-flex flex-column gap-2 modal-header pb-0"
+                  >
+                    <button
+                      type="button"
+                      class="btn-close"
+                      data-bs-dismiss="modal"
+                      data-bs-theme="light"
+                      aria-label="Close"
+                    ></button>
+
+                    <h1
+                      class="fs-3 fw-bolder modal-title text-color-secondary"
+                      id="modal-title-cv-batman"
+                    >
+                      CV BATMAN
+                    </h1>
+
+                    <!-- Artesanía de estrella -->
+                    <div class="align-items-center d-flex gap-3">
+                      <div class="bg-color-secondary line"></div>
+                      <i class="fa-solid fa-star fs-5 text-color-secondary"></i>
+                      <div class="bg-color-secondary line"></div>
+                    </div>
+                  </div>
+                  <div class="align-items-center d-flex flex-column modal-body">
+                    <img
+                      src="./img/CVBatman.png"
+                      alt="Imagen de CV Batman"
+                      class="img-fluid"
+                    />
+                    <!-- Descripción de la página -->
+                    <p
+                      class="ff-su fw-medium mb-0 text-black text-center w-75"
+                      style="font-size: 14px"
+                    >
+                      Página web de mi CV, usando como base un modelo de
+                      curriculum vitae de Batman proporcionado por la cátedra de
+                      Taller de Diseño Web.
+                    </p>
+                  </div>
+                  <div
+                    class="border-0 d-flex ff-su justify-content-center modal-footer pb-4 pt-0"
+                  >
+                    <a
+                      class="bg-primario btn fw-medium text-white"
+                      href="https://silviss-m.github.io/C7S-Curriculum-Vitae/"
+                      style="font-size: 13.5px"
+                      ><i class="fas fa-xmark" style="font-size: 13px"></i>
+                      Visitar Sitio</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Modal Tarjeta 3 -->
+          <article>
+            <div
+              class="modal fade"
+              id="Modal-Supers"
+              tabindex="-1"
+              aria-labelledby="modal-title-supers"
+              aria-hidden="true"
+            >
+              <div class="modal-dialog modal-lg">
+                <div class="bg-white border borde-primario modal-content">
+                  <div
+                    class="align-items-center border-bottom-0 d-flex flex-column gap-2 modal-header pb-0"
+                  >
+                    <button
+                      type="button"
+                      class="btn-close"
+                      data-bs-dismiss="modal"
+                      data-bs-theme="light"
+                      aria-label="Close"
+                    ></button>
+
+                    <h1
+                      class="fs-3 fw-bolder modal-title text-color-secondary"
+                      id="modal-title-supers"
+                    >
+                      SÚPERS
+                    </h1>
+
+                    <!-- Artesanía de estrella -->
+                    <div class="align-items-center d-flex gap-3">
+                      <div class="bg-color-secondary line"></div>
+                      <i class="fa-solid fa-star fs-5 text-color-secondary"></i>
+                      <div class="bg-color-secondary line"></div>
+                    </div>
+                  </div>
+
+                  <div class="align-items-center d-flex flex-column modal-body">
+                    <img
+                      src="./img/super.png"
+                      alt="Imagen de Superhéroes"
+                      class="img-fluid"
+                    />
+                    <!-- Descripción de la página -->
+                    <p
+                      class="ff-su fw-medium mb-0 text-black text-center w-75"
+                      style="font-size: 14px"
+                    >
+                      Modelo de página web con cartas de algunos superhéroes que
+                      incluye las opciones de contactarse con el dueño de la
+                      página, registrarse o iniciar sesión en la misma y crear
+                      otra/s cartas que pueden aparecer en la página principal,
+                      según la decisión del dueño.
+                    </p>
+                  </div>
+
+                  <div
+                    class="border-0 d-flex ff-su justify-content-center modal-footer pb-4 pt-0"
+                  >
+                    <a
+                      class="bg-primario btn fw-medium text-white"
+                      href="https://silviss-m.github.io/C14S-Disenio-Adaptativo/"
+                      style="font-size: 13.5px"
+                      ><i class="fas fa-xmark" style="font-size: 13px"></i>
+                      Visitar Sitio</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Modal Tarjeta 4 -->
+          <article>
+            <div
+              class="modal fade"
+              id="Modal-PetShop"
+              tabindex="-1"
+              aria-labelledby="modal-title-petshop"
+              aria-hidden="true"
+            >
+              <div class="modal-dialog modal-lg">
+                <div class="bg-white border borde-primario modal-content">
+                  <div
+                    class="align-items-center border-bottom-0 d-flex flex-column gap-2 modal-header pb-0"
+                  >
+                    <button
+                      type="button"
+                      class="btn-close"
+                      data-bs-dismiss="modal"
+                      data-bs-theme="light"
+                      aria-label="Close"
+                    ></button>
+
+                    <h1
+                      class="fs-3 fw-bolder modal-title text-color-secondary"
+                      id="modal-title-petshop"
+                    >
+                      PET SHOP
+                    </h1>
+
+                    <!-- Artesanía de estrella -->
+                    <div class="align-items-center d-flex gap-3">
+                      <div class="bg-color-secondary line"></div>
+                      <i class="fa-solid fa-star fs-5 text-color-secondary"></i>
+                      <div class="bg-color-secondary line"></div>
+                    </div>
+                  </div>
+
+                  <div class="align-items-center d-flex flex-column modal-body">
+                    <img
+                      src="./img/petshop.jpeg"
+                      alt="Imagen de Pet Shop"
+                      class="img-fluid"
+                    />
+                    <!-- Descripción de la página -->
+                    <p
+                      class="ff-su fw-medium mb-0 text-black text-center w-75"
+                      style="font-size: 14px"
+                    >
+                      Boceto de sitio web para una tienda de mascotas.
+                    </p>
+                  </div>
+
+                  <div
+                    class="border-0 d-flex ff-su justify-content-center modal-footer pb-4 pt-0"
+                  >
+                    <a
+                      class="bg-primario btn fw-medium text-white"
+                      href="https://silviss-m.github.io/C6S-Pet-Shop/"
+                      style="font-size: 13.5px"
+                      ><i class="fas fa-xmark" style="font-size: 13px"></i>
+                      Visitar Sitio</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Modal Tarjeta 5 -->
+          <article>
+            <div
+              class="modal fade"
+              id="Modal-Pizzeria"
+              tabindex="-1"
+              aria-labelledby="modal-title-pizzeria"
+              aria-hidden="true"
+            >
+              <div class="modal-dialog modal-lg">
+                <div class="bg-white border borde-primario modal-content">
+                  <div
+                    class="align-items-center border-bottom-0 d-flex flex-column gap-2 modal-header pb-0"
+                  >
+                    <button
+                      type="button"
+                      class="btn-close"
+                      data-bs-dismiss="modal"
+                      data-bs-theme="light"
+                      aria-label="Close"
+                    ></button>
+
+                    <h1
+                      class="fs-3 fw-bolder modal-title text-color-secondary"
+                      id="modal-title-pizzeria"
+                    >
+                      PIZZERÍA
+                    </h1>
+
+                    <!-- Artesanía de estrella -->
+                    <div class="align-items-center d-flex gap-3">
+                      <div class="bg-color-secondary line"></div>
+                      <i class="fa-solid fa-star fs-5 text-color-secondary"></i>
+                      <div class="bg-color-secondary line"></div>
+                    </div>
+                  </div>
+
+                  <div class="align-items-center d-flex flex-column modal-body">
+                    <img
+                      src="./img/pizza.jpeg"
+                      alt="Imagen de Pizzeria"
+                      class="img-fluid"
+                    />
+                    <!-- Descripción de la página -->
+                    <p
+                      class="ff-su fw-medium mb-0 text-black text-center w-75"
+                      style="font-size: 14px"
+                    >
+                      Modelo de sitio web sencillo para una pizzería.
+                    </p>
+                  </div>
+                  <div
+                    class="border-0 d-flex ff-su justify-content-center modal-footer pb-4 pt-0"
+                  >
+                    <a
+                      class="bg-primario btn fw-medium text-white"
+                      href="https://silviss-m.github.io/C11S-Pizza-Front/"
+                      style="font-size: 13.5px"
+                      ><i class="fas fa-xmark" style="font-size: 13px"></i>
+                      Visitar Sitio</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Modal Tarjeta 6 -->
+          <article>
+            <div
+              class="modal fade"
+              id="Modal-GameShop"
+              tabindex="-1"
+              aria-labelledby="modal-title-gameshop"
+              aria-hidden="true"
+            >
+              <div class="modal-dialog modal-lg">
+                <div class="bg-white border borde-primario modal-content">
+                  <div
+                    class="align-items-center border-bottom-0 d-flex flex-column gap-2 modal-header pb-0"
+                  >
+                    <button
+                      type="button"
+                      class="btn-close"
+                      data-bs-dismiss="modal"
+                      data-bs-theme="light"
+                      aria-label="Close"
+                    ></button>
+
+                    <h1
+                      class="fs-3 fw-bolder modal-title text-color-secondary"
+                      id="modal-title-gameshop"
+                    >
+                      GAME SHOP
+                    </h1>
+
+                    <!-- Artesanía de estrella -->
+                    <div class="align-items-center d-flex gap-3">
+                      <div class="bg-color-secondary line"></div>
+                      <i class="fa-solid fa-star fs-5 text-color-secondary"></i>
+                      <div class="bg-color-secondary line"></div>
+                    </div>
+                  </div>
+
+                  <div class="align-items-center d-flex flex-column modal-body">
+                    <img
+                      src="./img/gameshop.jpeg"
+                      alt="Imagen Game Shop"
+                      class="img-fluid"
+                    />
+                    <!-- Descripción de la página -->
+                    <p
+                      class="ff-su fw-medium mb-0 text-black text-center w-75"
+                      style="font-size: 14px"
+                    >
+                      Modelo de sitio web para una tienda de electrónica que
+                      vende principalmente videojuegos, sillas gamers y
+                      computadoras.
+                    </p>
+                  </div>
+                  <div
+                    class="border-0 d-flex ff-su justify-content-center modal-footer pb-4 pt-0"
+                  >
+                    <a
+                      class="bg-primario btn fw-medium text-white"
+                      href="https://silviss-m.github.io/GameShop/"
+                      style="font-size: 13.5px"
+                      ><i class="fas fa-xmark" style="font-size: 13px"></i>
+                      Visitar Sitio</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+      </section>
+
+      <!-- Sobre mí -->
+      <section
+        class="align-items-center bg-primario container-fluid d-flex justify-content-center flex-column gap-2 py-5"
+        id="sobre-mi"
+      >
+        <h2 class="fs-2 fw-bolder text-white">SOBRE MÍ</h2>
+
+        <!-- Artesanía de estrella -->
+        <div class="align-items-center d-flex gap-2">
+          <div class="line-sobre-mi"></div>
+          <i class="fa-solid fa-star fs-5 text-white"></i>
+          <div class="line-sobre-mi"></div>
+        </div>
+
+        <div class="justify-content-center mt-2 p-lg-0 p-sm-3 row">
+          <div class="col-lg-3 col-sm-12">
+            <p class="ff-su text-white">
+              Me gusta todo lo que tiene que ver con la computación. Actualmente
+              estudio Tecnicatura en Informática de Gestión en la Universidad
+              Nacional de La Pampa y mi objetivo es seguir formándome en esta
+              área y poder trabajar de ello en el futuro.
+            </p>
+          </div>
+          <div class="col-lg-3 col-sm-12">
+            <p class="ff-su text-white">
+              Otras cosas que me gustan son viajar, jugar al padel, la
+              fotografía, la geología, los animales, la pastelería, los juegos
+              para agilizar la mente y de cartas y ver fútbol.
+            </p>
+          </div>
+        </div>
+        <div class="ff-su mt-2 row">
+          <a
+            class="btn btn-outline-light px-3 py-2"
+            href="https://silviss-m.github.io/C7S-Curriculum-Vitae/"
+            ><i class="fa-solid fa-download"></i> Descargar CV</a
+          >
+        </div>
+      </section>
+
+      <!-- Sección Contactame -->
+      <section
+        class="align-items-center container d-flex flex-column gap-2 my-5"
+        id="contacto"
+      >
+        <h2 class="fw-bolder text-color-secondary">CONTACTAME</h2>
+
+        <!-- Artesanía de estrella -->
+        <div class="align-items-center d-flex gap-2">
+          <div class="bg-color-secondary line"></div>
+          <i class="fa-solid fa-star fs-5 text-color-secondary"></i>
+          <div class="bg-color-secondary line"></div>
+        </div>
+
+        <!-- Formulario de contacto -->
+        <form
+          class="align-items-start d-flex ff-su flex-column gap-4 pt-4"
+          action="/contactame"
+          method="get"
+        >
+          <input
+            class="border-0 border-bottom pb-3"
+            type="text"
+            name="nombre"
+            id="nombre"
+            placeholder="Nombre Completo"
+          />
+          <input
+            class="border-0 border-bottom pb-3"
+            type="email"
+            name="correo"
+            id="correo"
+            placeholder="Email"
+          />
+          <input
+            class="border-0 border-bottom pb-3"
+            type="number"
+            name="numero-telefono"
+            id="numero-telefono"
+            placeholder="Número de teléfono"
+          />
+          <textarea
+            class="border-0 border-bottom pb-3"
+            name="mensaje"
+            id="mensaje"
+            placeholder="Mensaje"
+          ></textarea>
+          <button
+            class="bg-primario btn fs-13 px-4 py-button text-white"
+            name="send"
+            id="send"
+          >
+            Send
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <section
+        class="align-items-center align-items-lg-stretch bg-footer container-fluid d-flex flex-column flex-lg-row flex-wrap gap-4 gap-lg-0 justify-content-lg-evenly p-5 text-center text-white"
+      >
+        <!-- Columna Mi lugar -->
+        <div class="align-items-center d-flex flex-column gap-2">
+          <h3 class="fs-5 fw-bolder mt-lg-3">MI LUGAR</h3>
+          <p class="ff-su">
+            Rogers N<br />
+            Santa Rosa, La Pampa 6300
+          </p>
+        </div>
+
+        <!-- Columna Sigamos conectados -->
+        <div class="align-items-center d-flex flex-column gap-2">
+          <h3 class="fs-5 fw-bolder mt-lg-3">SIGAMOS CONECTADOS</h3>
+
+          <!-- Redes Sociales -->
+          <ul class="d-flex gap-2 justify-content-center list-unstyled">
+            <li
+              class="align-items-center border border-2 border-white d-flex justify-content-center rounded-circle"
+              style="width: 40px; height: 40px"
+            >
+              <a
+                class="text-decoration-none"
+                href="https://www.facebook.com/silvina.sil.68263"
+              ></a
+              ><i class="fa-brands fa-facebook-f fs-6 text-white"></i>
+            </li>
+            <li
+              class="align-items-center border border-2 border-white d-flex justify-content-center rounded-circle"
+              style="width: 40px; height: 40px"
+            >
+              <a
+                class="text-decoration-none"
+                href="https://www.instagram.com/silvinasm/"
+                ><i class="fa-brands fa-instagram fs-6 text-white"></i
+              ></a>
+            </li>
+            <li
+              class="align-items-center border border-2 border-white d-flex justify-content-center rounded-circle"
+              style="width: 40px; height: 40px"
+            >
+              <a
+                class="text-decoration-none"
+                href="https://ar.linkedin.com/"
+              ></a
+              ><i class="fa-brands fa-linkedin-in fs-6 text-white"></i>
+            </li>
+            <li
+              class="align-items-center border border-2 border-white d-flex justify-content-center rounded-circle"
+              style="width: 40px; height: 40px"
+            >
+              <a
+                class="text-decoration-none"
+                href="https://github.com/silviss-m"
+              ></a
+              ><i class="fa-brands fa-github fs-6 text-white"></i>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Columna Sobre mí -->
+        <div class="align-items-center d-flex flex-column gap-2">
+          <h3 class="fs-5 fw-bolder mt-lg-3">SOBRE MÍ</h3>
+          <p class="ff-su mt-2" style="max-width: 345px">
+            Soy una persona creativa y con ganas de aprender. Tengo
+            conocimientos de HTML, CSS y Bootstrap.
+          </p>
+        </div>
+      </section>
+
+      <!-- Copyright -->
+      <div
+        class="align-items-center bg-copyright d-flex justify-content-center p-4"
+      >
+        <p class="ff-su fs-13 fw-medium m-0 text-white text-center">
+          Copyright © Portfolio 2025
+        </p>
+      </div>
+    </footer>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
